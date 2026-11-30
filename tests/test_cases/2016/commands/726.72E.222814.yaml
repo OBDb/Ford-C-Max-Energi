@@ -4,8 +4,8 @@ test_cases:
     CMAXE_TP_FR: 21.55
   response: 72E0562281401AF
 - expected_values:
-    CMAXE_TP_FR: 25.25
-  response: 72E0562281401F9
+    CMAXE_TP_FR: 25.45
+  response: 72E0562281401FD
 - expected_values:
     CMAXE_TP_FR: 25.95
   response: '72E056228140207'
