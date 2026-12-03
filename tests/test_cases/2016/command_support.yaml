@@ -274,6 +274,7 @@ supported_commands_by_ecu:
   - 7E6.7EE.0104
   - 7E6.7EE.0105
   - 7E6.7EE.010C
+  - 7E6.7EE.010D
   - 7E6.7EE.0131
   - 7E6.7EE.221E12:CMAXE_GEAR_CMD
   - 7E6.7EE.221E1C
