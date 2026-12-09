@@ -1,0 +1,20 @@
+command_id: 726.22412A
+test_cases:
+- expected_values:
+    CMAXE_DRIVER_WINDOW: 835
+  response: 72E0562412A0343
+- expected_values:
+    CMAXE_DRIVER_WINDOW: 842
+  response: 72E0562412A034A
+- expected_values:
+    CMAXE_DRIVER_WINDOW: 859
+  response: 72E0562412A035B
+- expected_values:
+    CMAXE_DRIVER_WINDOW: 864
+  response: 72E0562412A0360
+- expected_values:
+    CMAXE_DRIVER_WINDOW: 869
+  response: 72E0562412A0365
+- expected_values:
+    CMAXE_DRIVER_WINDOW: 870
+  response: 72E0562412A0366

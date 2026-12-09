@@ -21,8 +21,8 @@ test_cases:
     7E805621E1C00F8
     7EE05621E1C0491
 - expected_values:
-    CMAXE_TT: 7.375
-  response: 7EE05621E1C0076
+    CMAXE_TT: 5.5625
+  response: 7EE05621E1C0059
 - expected_values:
     CMAXE_TT: 8.8125
   response: |-

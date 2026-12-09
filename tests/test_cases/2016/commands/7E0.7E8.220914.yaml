@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.220914
+test_cases:
+- expected_values:
+    CMAXE_APP1_V: 0.78125
+  response: '7E8056209140320'
+- expected_values:
+    CMAXE_APP1_V: 1.14941
+  response: '7E8056209140499'
+- expected_values:
+    CMAXE_APP1_V: 1.22168
+  response: 7E80562091404E3
+- expected_values:
+    CMAXE_APP1_V: 1.25391
+  response: '7E8056209140504'
+- expected_values:
+    CMAXE_APP1_V: 1.37305
+  response: 7E805620914057E
+- expected_values:
+    CMAXE_APP1_V: 1.43164
+  response: 7E80562091405BA
+- expected_values:
+    CMAXE_APP1_V: 1.7002
+  response: 7E80562091406CD
+- expected_values:
+    CMAXE_APP1_V: 1.70996
+  response: 7E80562091406D7
+- expected_values:
+    CMAXE_APP1_V: 1.86035
+  response: '7E8056209140771'
