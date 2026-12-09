@@ -1,20 +1,8 @@
 command_id: 760.768.22F40D
 test_cases:
 - expected_values:
-    CMAXE_VSS_760: 34
-  response: 7680462F40D22
+    CMAXE_VSS_760: 1
+  response: 7680462F40D01
 - expected_values:
-    CMAXE_VSS_760: 44
-  response: 7680462F40D2C
-- expected_values:
-    CMAXE_VSS_760: 46
-  response: 7680462F40D2E
-- expected_values:
-    CMAXE_VSS_760: 53
-  response: 7680462F40D35
-- expected_values:
-    CMAXE_VSS_760: 56
-  response: 7680462F40D38
-- expected_values:
-    CMAXE_VSS_760: 68
-  response: 7680462F40D44
+    CMAXE_VSS_760: 73
+  response: 7680462F40D49

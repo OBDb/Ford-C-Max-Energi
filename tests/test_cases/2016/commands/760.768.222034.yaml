@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     CMAXE_BRK_HYD_KPA: 0
   response: '768056220340000'
+- expected_values:
+    CMAXE_BRK_HYD_KPA: 66.6
+  response: '768056220340002'
