@@ -4,8 +4,20 @@ test_cases:
     CMAXE_BRK_PDL_PCT: 0.04
   response: '768056228230004'
 - expected_values:
+    CMAXE_BRK_PDL_PCT: 2.79
+  response: '768056228230117'
+- expected_values:
+    CMAXE_BRK_PDL_PCT: 5.46
+  response: '768056228230222'
+- expected_values:
     CMAXE_BRK_PDL_PCT: 5.91
   response: 76805622823024F
+- expected_values:
+    CMAXE_BRK_PDL_PCT: -0.17
+  response: 76805622823FFEF
+- expected_values:
+    CMAXE_BRK_PDL_PCT: -0.1
+  response: 76805622823FFF6
 - expected_values:
     CMAXE_BRK_PDL_PCT: -0.02
   response: 76805622823FFFE
