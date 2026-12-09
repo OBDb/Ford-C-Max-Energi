@@ -1,0 +1,29 @@
+command_id: 7E4.7EC.224807
+test_cases:
+- expected_values:
+    CMAXE_CONTACTOR_V_TOT: 284.53
+  response: 7EC056248076F25
+- expected_values:
+    CMAXE_CONTACTOR_V_TOT: 287.74
+  response: 7EC056248077066
+- expected_values:
+    CMAXE_CONTACTOR_V_TOT: 294.49
+  response: 7EC056248077309
+- expected_values:
+    CMAXE_CONTACTOR_V_TOT: 294.82
+  response: 7EC05624807732A
+- expected_values:
+    CMAXE_CONTACTOR_V_TOT: 296.43
+  response: 7EC0562480773CB
+- expected_values:
+    CMAXE_CONTACTOR_V_TOT: 296.82
+  response: 7EC0562480773F2
+- expected_values:
+    CMAXE_CONTACTOR_V_TOT: 302.19
+  response: 7EC05624807760B
+- expected_values:
+    CMAXE_CONTACTOR_V_TOT: 318.47
+  response: 7EC056248077C67
+- expected_values:
+    CMAXE_CONTACTOR_V_TOT: 319.57
+  response: 7EC056248077CD5

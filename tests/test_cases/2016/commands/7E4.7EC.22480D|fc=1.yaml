@@ -1,8 +1,8 @@
 command_id: 7E4.7EC.22480D|fc=1
 test_cases:
 - expected_values:
-    CMAXE_HVBAT_V: 282.57
-  response: 7EC0562480D6E61
+    CMAXE_HVBAT_V: 281.7
+  response: 7EC0562480D6E0A
 - expected_values:
     CMAXE_HVBAT_V: 294.4
   response: 7EC0562480D7300
