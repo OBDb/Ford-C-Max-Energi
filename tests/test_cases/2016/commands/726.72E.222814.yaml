@@ -1,8 +1,8 @@
 command_id: 726.72E.222814
 test_cases:
 - expected_values:
-    CMAXE_TP_FR: 21.55
-  response: 72E0562281401AF
+    CMAXE_TP_FR: 20.55
+  response: 72E05622814019B
 - expected_values:
     CMAXE_TP_FR: 25.45
   response: 72E0562281401FD
