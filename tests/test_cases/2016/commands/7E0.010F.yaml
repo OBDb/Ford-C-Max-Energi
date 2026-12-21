@@ -9,3 +9,15 @@ test_cases:
 - expected_values:
     IAT: 23
   response: 7E803410F3F
+- expected_values:
+    IAT: 24
+  response: 7E803410F40
+- expected_values:
+    IAT: 28
+  response: 7E803410F44
+- expected_values:
+    IAT: 33
+  response: 7E803410F49
+- expected_values:
+    IAT: 34
+  response: 7E803410F4A
