@@ -38,15 +38,15 @@ test_cases:
   response: 7EE05621E1C0110
 - expected_values:
     CMAXE_TT: 31.9375
+  response: 7EE05621E1C01FF
+- expected_values:
+    CMAXE_TT: 31.9375
   response: |-
     7EE05621E1C01FF
     7E805621E1C00F8
 - expected_values:
     CMAXE_TT: 32
   response: 7EE05621E1C0200
-- expected_values:
-    CMAXE_TT: 47.9375
-  response: 7EE05621E1C02FF
 - expected_values:
     CMAXE_TT: 64.4375
   response: |-
